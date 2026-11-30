@@ -4,6 +4,9 @@ name: Reproduce analysis
 
 on:
   push:
+    paths-ignore:
+      - '**.md'
+      - 'figures/**'
   workflow_dispatch:   # allows a manual rerun from the Actions tab
 
 jobs:
