@@ -79,7 +79,12 @@ In the published run, 24 mice had every readout measured. After filtering, 74 ge
 - Independent of treatment, which genera move with each disease readout?
 - Could a microbial shift, rather than the drug, account for the protection?
 
-**Result:** *Lactobacillus* was the only genus associated with aortic plaque. Within treatment groups, mice with more *Lactobacillus* had less plaque, consistent with the strain-specific effects of *Lactobacillus* reported in the literature. Seryl modification stayed significant after controlling for *Lactobacillus*, so expansion of *Lactobacillus*, while correlated with reduced disease, cannot fully explain the benefit seen in SerBut-treated mice. Water and NaBut groups showed a negative correlation between *Lactobacillus* and plaque; SerBut-treated mice showed none (Supplemental Figure 8B–C). Separately, twenty-four genera were negatively associated with the LDL-C fraction, and associations with immune-cell readouts were sparse.
+**Result:** *Lactobacillus* was the only genus associated with aortic plaque. Within treatment groups, mice with more *Lactobacillus* had less plaque, consistent with the strain-specific effects of *Lactobacillus* reported in the literature. Seryl modification stayed significant after controlling for *Lactobacillus*, so expansion of *Lactobacillus*, while correlated with reduced disease, cannot fully explain the benefit seen in SerBut-treated mice. Water and NaBut groups showed a negative correlation between *Lactobacillus* and plaque; SerBut-treated mice showed none (Supplemental Figure 8B–C).
+
+![Lactobacillus abundance vs. plaque, by treatment group](figures/lactobacillus_vs_plaque_by_group.png)
+*Lactobacillus relative abundance (%) against aortic root plaque (%) in each mouse, with a linear fit per group. In NaBut-treated mice, more Lactobacillus goes with less plaque; in SerBut-treated mice there is no relationship, so SerBut's lower plaque is not tracking Lactobacillus.*
+
+Separately, twenty-four genera were negatively associated with the LDL-C fraction, and associations with immune-cell readouts were sparse.
 
 ### 3. Is butyrate itself associated with pathology? (Supplemental Figure 9A)
 
@@ -147,7 +152,10 @@ source("R/check_against_published.R")
 
 - **Correlation, not mechanism.** Claiming that SerBut works completely independently of the microbiome would be too strong given these data. That would require depleting the microbiome with antibiotics before treatment, or testing in germ-free mice.
 - **Genus-level resolution.** 16S rRNA sequencing can't reliably identify species, so we can't know the function of species within a genus, and can only describe correlations and potential interactions between genera. Species-level sequencing is the gold standard for conclusions about beneficial bacteria.
-- **Rare genera and cage effects.** Some genera were driven more by cage effects than by treatment. We therefore removed taxa present in fewer than 10% of samples before modeling, a step used in other peer-reviewed microbiome studies.
+- **Rare genera and cage effects.** Some genera were driven more by cage effects than by treatment. We therefore removed taxa present in fewer than 10% of samples before modeling, a step used in other peer-reviewed microbiome studies. For example, *Bacteroides* and *Muribaculum* appeared significantly higher in NaBut-treated mice, but split by cage, they came entirely from one NaBut cage. Both were removed by the 10% filter.
+
+  ![Bacteroides and Muribaculum abundance by group and by cage](figures/reviewer_cage_effects_bacteroides_muribaculum.png)
+  *Prepared during peer review; not in the published paper. Relative abundance by treatment group (left of each pair, ANOVA p-values shown) and by cage (right of each pair).*
 - **Complete cases only.** Some readouts couldn't be measured (for example, due to mouse deaths or heart sections that couldn't be scored). Mice missing any readout were removed before modeling, leaving 24 mice.
 - **One time point, one sex.** Only week-6 samples from female ApoE–/– mice were sequenced. Sex is known to affect atherosclerosis and immune responses in this model.
 - **Multiple testing.** Each regression includes three predictors, and we used P < 0.025 within each model as its significance cutoff. Benjamini–Hochberg FDR values are reported alongside in the output tables: `FDR` adjusts across the terms of each model, and `adj_P` across all tests of a term.
