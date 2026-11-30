@@ -18,7 +18,7 @@ Butyrate, a short-chain fatty acid made by gut bacteria, protects against athero
 
 In ApoE–/– mice on a high-fat diet, SerBut lowered LDL cholesterol, inflammatory cytokines and circulating neutrophils. It also slowed aortic plaque progression and reduced liver injury, all more effectively than the same dose of sodium butyrate (NaBut).
 
-**This analysis asks whether the gut microbiome explains those effects.** Butyrate and gut bacteria influence each other, so a change in the microbiome, rather than the drug, could plausibly be behind the protection. The regression separates three possible influences on each disease readout: butyrate itself, the serine modification and individual bacterial genera.
+**Butyrate is made by gut bacteria and shapes them in turn, so we asked whether SerBut's benefits could be explained by changes in the gut microbiome.** We did not see compelling overall changes in the microbiome between groups at 6 weeks. Instead, we used sequential multiple linear regressions to ask, genus by genus, whether the association between treatment and disease held after controlling for each genus's abundance. This analysis is supplementary to the paper's main claims, and it does not claim that SerBut acts on the microbiome.
 
 ## Experimental design
 
@@ -69,7 +69,7 @@ In the published run, 24 mice had every readout measured. After filtering, 74 ge
 - Does SerBut do more than deliver butyrate?
 - Does that effect hold regardless of which gut bacteria are present?
 
-**Result:** the Seryl term was negatively associated with aortic root plaque in 67 of 73 models (P < 0.025), and positively associated with the HDL-C fraction in 33 of 73. This suggests SerBut's effect on plaque is not explained by any single genus or by butyrate alone.
+**Result:** the seryl modification, which distinguishes SerBut from NaBut in our models, remained significantly associated with reduced plaque after controlling for butyrate and for 67 of 73 genera (P < 0.025). It was also positively associated with the HDL-C fraction in 33 of 73 models. It lost significance for plaque only after controlling for a handful of genera (*Amedibacillus*, *Acetitomaculum*, *Staphylococcus*, *Bifidobacterium*, *Dubosiella* and *Butyrivibrio*; Supplemental Figure 7B–G). These were mostly low-abundance genera that did not vary between treatment groups. We hypothesize that SerBut's effect on plaque may be direct, rather than mediated through the aspects of the microbiome that NaBut may require.
 
 ### 2. Which gut bacteria track pathology? (Supplemental Figure 8A)
 
@@ -79,7 +79,7 @@ In the published run, 24 mice had every readout measured. After filtering, 74 ge
 - Independent of treatment, which genera move with each disease readout?
 - Could a microbial shift, rather than the drug, account for the protection?
 
-**Result:** *Lactobacillus* was the only genus associated with aortic plaque, and that association was negative (higher *Lactobacillus*, less plaque; see Supplemental Figure 8B–C). Twenty-four genera were negatively associated with the LDL-C fraction. Associations with immune-cell readouts were sparse.
+**Result:** *Lactobacillus* was the only genus associated with aortic plaque. Within treatment groups, mice with more *Lactobacillus* had less plaque, consistent with the strain-specific effects of *Lactobacillus* reported in the literature. Seryl modification stayed significant after controlling for *Lactobacillus*, so expansion of *Lactobacillus*, while correlated with reduced disease, cannot fully explain the benefit seen in SerBut-treated mice. Water and NaBut groups showed a negative correlation between *Lactobacillus* and plaque; SerBut-treated mice showed none (Supplemental Figure 8B–C). Separately, twenty-four genera were negatively associated with the LDL-C fraction, and associations with immune-cell readouts were sparse.
 
 ### 3. Is butyrate itself associated with pathology? (Supplemental Figure 9A)
 
@@ -88,7 +88,7 @@ In the published run, 24 mice had every readout measured. After filtering, 74 ge
 **Questions it answers**
 - Does butyrate in either form (NaBut or SerBut) associate with each readout once the microbiome and the serine modification are accounted for?
 
-**Result:** butyrate was negatively associated with aortic CD11b⁺CCR2⁺ monocytes in most genus models, with a few associations for other immune-cell readouts. It was not associated with plaque or lipids. Together with the Seryl results, this is consistent with the serine modification contributing to SerBut's added benefit on plaque.
+**Result:** by contrast, unmodified butyrate could not explain the reduced disease pathology on its own. Once genera with known roles in disease, such as *Clostridium* cluster XIVa and *Lactobacillus*, were controlled for, butyrate treatment no longer correlated with plaque. NaBut's effects on plaque can therefore be modeled linearly with the abundance of these genera, while SerBut's cannot. Butyrate remained negatively associated with aortic CD11b⁺CCR2⁺ monocytes in most genus models.
 
 ---
 
@@ -145,11 +145,12 @@ source("R/check_against_published.R")
 
 ## Limitations
 
-- **Associations, not causation.** The regressions show which genera move with pathology. They do not show that a genus causes disease or protection.
-- **Small sample.** 24 mice across three groups; each model has three predictors, so estimates are noisy and should be read as hypothesis-generating.
-- **One time point.** Only week-6 fecal samples are modeled; fecal composition is a proxy for the colonic community.
-- **Multiple testing.** Significance uses P < 0.025, as in the paper, with Benjamini–Hochberg FDR reported alongside. The `FDR` column adjusts across the terms of each model; `adj_P` adjusts across all tests of a term.
-- **Rarefaction** discards reads at random; the fixed seed makes results reproducible, but a different seed would shift low-abundance genera slightly.
+- **Correlation, not mechanism.** Claiming that SerBut works completely independently of the microbiome would be too strong given these data. That would require depleting the microbiome with antibiotics before treatment, or testing in germ-free mice.
+- **Genus-level resolution.** 16S rRNA sequencing can't reliably identify species, so we can't know the function of species within a genus, and can only describe correlations and potential interactions between genera. Species-level sequencing is the gold standard for conclusions about beneficial bacteria.
+- **Rare genera and cage effects.** Some genera were driven more by cage effects than by treatment. We therefore removed taxa present in fewer than 10% of samples before modeling, a step used in other peer-reviewed microbiome studies.
+- **Complete cases only.** Some readouts couldn't be measured (for example, due to mouse deaths or heart sections that couldn't be scored). Mice missing any readout were removed before modeling, leaving 24 mice.
+- **One time point, one sex.** Only week-6 samples from female ApoE–/– mice were sequenced. Sex is known to affect atherosclerosis and immune responses in this model.
+- **Multiple testing.** Each regression includes three predictors, and we used P < 0.025 within each model as its significance cutoff. Benjamini–Hochberg FDR values are reported alongside in the output tables: `FDR` adjusts across the terms of each model, and `adj_P` across all tests of a term.
 
 ## Notes on this version
 
