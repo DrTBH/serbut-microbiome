@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "SerBut 16S rRNA microbiome analysis"
+authors:
+  - family-names: Beckman
+    given-names: Taryn N.
+    orcid: "https://orcid.org/0000-0002-4634-3856"
+repository-code: "https://github.com/DrTBH/serbut-microbiome"
+license: MIT
+preferred-citation:
+  type: article
+  title: "A prometabolite strategy inhibits cardiometabolic disease in an ApoE–/– murine model of atherosclerosis"
+  authors:
+    - family-names: Beckman
+      given-names: Taryn N.
+    - family-names: Volpatti
+      given-names: Lisa R.
+    - family-names: Norton de Matos
+      given-names: Salvador
+    - family-names: Slezak
+      given-names: Anna J.
+    - family-names: Reda
+      given-names: Joseph W.
+    - family-names: Weinstock
+      given-names: Ada
+    - family-names: Ziolkowski
+      given-names: Leah
+    - family-names: Turk
+      given-names: Alex
+    - family-names: Budina
+      given-names: Erica
+    - family-names: Cao
+      given-names: Shijie
+    - family-names: Borjas
+      given-names: Gustavo
+    - family-names: Kwon
+      given-names: Jung Woo
+    - family-names: deLeon
+      given-names: Orlando
+    - family-names: Refvik
+      given-names: Kirsten C.
+    - family-names: Lauterbach
+      given-names: Abigail L.
+    - family-names: Gomes
+      given-names: Suzana
+    - family-names: Chang
+      given-names: Eugene B.
+    - family-names: Hubbell
+      given-names: Jeffrey A.
+  journal: "JCI Insight"
+  year: 2025
+  volume: 10
+  issue: 15
+  start: e191090
+  doi: "10.1172/jci.insight.191090"

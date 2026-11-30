@@ -1,0 +1,678 @@
+taxonID,Kingdom,Phylum,Class,Order,Family,Genus
+ASV00002;seqs=24417148;samples=5878,Bacteria,Firmicutes,Bacilli,Lactobacillales,Enterococcaceae,Enterococcus
+ASV00004;seqs=21274592;samples=8587,Bacteria,Firmicutes,Bacilli,Lactobacillales,Lactobacillaceae,Lactobacillus
+ASV00005;seqs=19488921;samples=7840,Bacteria,Verrucomicrobia,Verrucomicrobiae,Verrucomicrobiales,Akkermansiaceae,Akkermansia
+ASV00009;seqs=12625210;samples=7053,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Turicibacter
+ASV00012;seqs=8156710;samples=1867,Bacteria,Firmicutes,Bacilli,Lactobacillales,Streptococcaceae,Lactococcus
+ASV00013;seqs=7990821;samples=2853,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Faecalibaculum
+ASV00016;seqs=6526862;samples=1345,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Dubosiella
+ASV00025;seqs=4192098;samples=4163,Bacteria,Firmicutes,Clostridia,Clostridiales,Peptostreptococcaceae,Romboutsia
+ASV00027;seqs=4031714;samples=5089,Bacteria,Actinobacteria,Actinobacteria,Bifidobacteriales,Bifidobacteriaceae,Bifidobacterium
+ASV00029;seqs=3660978;samples=4341,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiaceae 1,Clostridium sensu stricto
+ASV00034;seqs=2942023;samples=3677,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Muribaculaceae,Paramuribaculum
+ASV00035;seqs=2916222;samples=4960,Bacteria,Firmicutes,Bacilli,Lactobacillales,Lactobacillaceae,Limosilactobacillus
+ASV00036;seqs=2876995;samples=2835,Bacteria,Firmicutes,Clostridia,Clostridiales,Peptostreptococcaceae,Romboutsia
+ASV00055;seqs=2177699;samples=2890,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiaceae 1,Clostridium sensu stricto
+ASV00058;seqs=2084808;samples=4279,Eukaryota,Plantae,Liliopsida,Poales,Poaceae,Zea
+ASV00067;seqs=1761110;samples=1962,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Muribaculaceae,Duncaniella
+ASV00068;seqs=1736625;samples=2187,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Muribaculaceae,Duncaniella
+ASV00083;seqs=1514640;samples=3452,Bacteria,Tenericutes,Mollicutes,Anaeroplasmatales,Anaeroplasmataceae,Anaeroplasma
+ASV00085;seqs=1342504;samples=2035,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Muribaculaceae,Paramuribaculum
+ASV00088;seqs=1309207;samples=3359,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Schaedlerella
+ASV00091;seqs=1277510;samples=1453,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Muribaculaceae,Duncaniella
+ASV00095;seqs=1179851;samples=1678,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Muribaculaceae,Paramuribaculum
+ASV00097;seqs=1158404;samples=1812,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Tyzzerella
+ASV00102;seqs=1065740;samples=1698,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Muribaculaceae,Duncaniella
+ASV00104;seqs=1041401;samples=2562,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV00110;seqs=972478;samples=1616,Bacteria,Firmicutes,Bacilli,Bacillales,Staphylococcaceae,Staphylococcus
+ASV00112;seqs=939257;samples=2357,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Clostridium XVIII
+ASV00121;seqs=863839;samples=2000,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Bacteroidaceae,Bacteroides
+ASV00124;seqs=844494;samples=5069,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Oscillibacter
+ASV00127;seqs=812655;samples=2162,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00129;seqs=791628;samples=802,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Muribaculaceae,Duncaniella
+ASV00135;seqs=751598;samples=4051,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Murimonas
+ASV00137;seqs=721758;samples=1760,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerobium
+ASV00139;seqs=714056;samples=2227,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Ruthenibacterium
+ASV00151;seqs=654728;samples=1525,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiaceae 1,Clostridium sensu stricto
+ASV00154;seqs=617794;samples=2754,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Massiliimalia
+ASV00157;seqs=608885;samples=2093,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV00158;seqs=607737;samples=2787,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Amedibacillus
+ASV00160;seqs=598991;samples=548,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00170;seqs=569100;samples=3696,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Acutalibacter
+ASV00172;seqs=565083;samples=2616,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00177;seqs=553745;samples=2313,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00178;seqs=552417;samples=4187,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Marvinbryantia
+ASV00179;seqs=547151;samples=2648,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Petroclostridium
+ASV00180;seqs=545713;samples=3820,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV00183;seqs=539351;samples=2233,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Rikenellaceae,Alistipes
+ASV00190;seqs=512562;samples=970,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Ercella
+ASV00191;seqs=511544;samples=3872,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Lawsonibacter
+ASV00192;seqs=510235;samples=2481,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00193;seqs=505903;samples=2890,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lachnospiracea_incertae_sedis
+ASV00194;seqs=505631;samples=1397,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00195;seqs=505545;samples=1632,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00210;seqs=430022;samples=488,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00212;seqs=415749;samples=1944,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Enterocloster
+ASV00215;seqs=409929;samples=1586,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Muribaculaceae,Duncaniella
+ASV00216;seqs=409107;samples=3591,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Schaedlerella
+ASV00219;seqs=403522;samples=1430,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00221;seqs=398472;samples=2797,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Monoglobus
+ASV00222;seqs=396564;samples=3544,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Oscillibacter
+ASV00223;seqs=394013;samples=1788,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiaceae 1,Clostridium sensu stricto
+ASV00225;seqs=392075;samples=4162,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Blautia
+ASV00227;seqs=386332;samples=1114,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Muribaculaceae,Paramuribaculum
+ASV00228;seqs=384802;samples=1334,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Stomatobaculum
+ASV00229;seqs=383688;samples=1554,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00230;seqs=382631;samples=2018,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerotignum
+ASV00231;seqs=378154;samples=1544,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Herbinix
+ASV00232;seqs=374468;samples=4461,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV00235;seqs=364032;samples=1630,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Massiliimalia
+ASV00238;seqs=354395;samples=1582,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Rikenellaceae,Alistipes
+ASV00239;seqs=352207;samples=1998,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Tepidibaculum
+ASV00240;seqs=352106;samples=3167,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV00250;seqs=342773;samples=1603,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV00251;seqs=340495;samples=2477,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Erysipelotrichaceae_incertae_sedis
+ASV00252;seqs=339214;samples=1766,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00257;seqs=335151;samples=1971,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Muribaculaceae,Paramuribaculum
+ASV00268;seqs=306789;samples=1180,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerostipes
+ASV00269;seqs=304935;samples=2428,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00270;seqs=301967;samples=1027,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiales_Incertae Sedis XII,Acidaminobacter
+ASV00274;seqs=298980;samples=2315,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Monoglobus
+ASV00283;seqs=284082;samples=1901,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Agathobacter
+ASV00286;seqs=281244;samples=2423,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Enterocloster
+ASV00288;seqs=279355;samples=1034,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiaceae 1,Clostridium sensu stricto
+ASV00289;seqs=278403;samples=1708,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Eisenbergiella
+ASV00292;seqs=275714;samples=1947,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00293;seqs=271857;samples=426,Bacteria,Firmicutes,Bacilli,Bacillales,Staphylococcaceae,Staphylococcus
+ASV00295;seqs=270089;samples=1666,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Ruminococcus
+ASV00296;seqs=269199;samples=2313,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Murimonas
+ASV00297;seqs=268554;samples=2011,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiaceae 3,Caldisalinibacter
+ASV00300;seqs=265996;samples=1868,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00303;seqs=263606;samples=835,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV00306;seqs=261821;samples=1948,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Sporobacter
+ASV00312;seqs=255504;samples=2284,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerostipes
+ASV00313;seqs=252648;samples=2074,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Longibaculum
+ASV00316;seqs=246639;samples=2600,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00324;seqs=239523;samples=686,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Schaedlerella
+ASV00327;seqs=234070;samples=964,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Monoglobus
+ASV00330;seqs=230502;samples=1403,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lachnospiracea_incertae_sedis
+ASV00333;seqs=225326;samples=1266,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00334;seqs=223088;samples=1318,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00340;seqs=216074;samples=1568,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00347;seqs=210622;samples=1252,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lachnotalea
+ASV00358;seqs=199304;samples=1891,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00363;seqs=197881;samples=871,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00365;seqs=195965;samples=1919,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Fusicatenibacter
+ASV00369;seqs=194500;samples=821,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00376;seqs=187151;samples=791,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00380;seqs=185216;samples=2579,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV00382;seqs=184323;samples=1400,Bacteria,Cyanobacteria/Chloroplast,Chloroplast,Chloroplast,Chloroplast,Streptophyta
+ASV00385;seqs=182310;samples=2541,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV00386;seqs=182307;samples=3801,Bacteria,Firmicutes,Negativicutes,Selenomonadales,Sporomusaceae,Anaerosinus
+ASV00389;seqs=181706;samples=1230,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00392;seqs=178558;samples=1936,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00396;seqs=176236;samples=54,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Faecalibaculum
+ASV00397;seqs=175459;samples=1482,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Clostridium IV
+ASV00400;seqs=175344;samples=2476,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Stomatobaculum
+ASV00401;seqs=174858;samples=903,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Ercella
+ASV00405;seqs=172776;samples=941,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Monoglobus
+ASV00406;seqs=172244;samples=2410,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Enterocloster
+ASV00418;seqs=166518;samples=1607,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00424;seqs=160413;samples=2478,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV00425;seqs=160394;samples=1550,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV00428;seqs=159792;samples=2664,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Merdimonas
+ASV00429;seqs=158495;samples=3053,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV00444;seqs=149349;samples=2772,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Butyrivibrio
+ASV00446;seqs=147016;samples=1655,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Faecalimonas
+ASV00448;seqs=145774;samples=1332,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00454;seqs=142447;samples=1798,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00459;seqs=141197;samples=1558,Bacteria,Firmicutes,Clostridia,Clostridiales,Catabacteriaceae,Catabacter
+ASV00460;seqs=140766;samples=1790,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00465;seqs=139769;samples=590,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Muribaculaceae,Muribaculum
+ASV00471;seqs=136796;samples=907,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV00477;seqs=135384;samples=1729,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Murimonas
+ASV00490;seqs=128687;samples=449,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Muricomes
+ASV00495;seqs=127916;samples=2102,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00501;seqs=125026;samples=2706,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lachnospiracea_incertae_sedis
+ASV00503;seqs=124037;samples=1728,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flavonifractor
+ASV00504;seqs=123936;samples=1488,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Coprococcus
+ASV00505;seqs=123163;samples=1044,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00507;seqs=122461;samples=2285,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerotignum
+ASV00508;seqs=122147;samples=934,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Clostridium IV
+ASV00518;seqs=119095;samples=1776,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Paludicola
+ASV00523;seqs=117683;samples=340,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Ercella
+ASV00525;seqs=117218;samples=1380,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Murimonas
+ASV00527;seqs=117147;samples=1491,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00529;seqs=116803;samples=895,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiales_Incertae Sedis XII,Guggenheimella
+ASV00537;seqs=112881;samples=655,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00539;seqs=111531;samples=609,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00547;seqs=108850;samples=2175,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV00551;seqs=108197;samples=784,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Ercella
+ASV00556;seqs=107249;samples=1927,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Dorea
+ASV00557;seqs=106826;samples=591,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00566;seqs=104350;samples=3112,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Intestinimonas
+ASV00571;seqs=103646;samples=2141,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Merdimonas
+ASV00575;seqs=102998;samples=2344,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00577;seqs=102420;samples=498,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00580;seqs=102205;samples=1800,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00582;seqs=102101;samples=724,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00594;seqs=99863;samples=2354,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Robinsoniella
+ASV00596;seqs=99292;samples=1606,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV00604;seqs=97749;samples=1614,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Pseudoflavonifractor
+ASV00606;seqs=97455;samples=1203,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Enterocloster
+ASV00609;seqs=95220;samples=948,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lactonifactor
+ASV00615;seqs=94413;samples=2041,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Dysosmobacter
+ASV00617;seqs=93919;samples=1519,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Neglecta
+ASV00619;seqs=93429;samples=1916,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Oscillibacter
+ASV00620;seqs=93182;samples=1067,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Schaedlerella
+ASV00624;seqs=91389;samples=1373,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Intestinimonas
+ASV00626;seqs=90748;samples=2083,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV00631;seqs=90389;samples=2970,Bacteria,Actinobacteria,Coriobacteriia,Coriobacteriales,Coriobacteriaceae,Senegalimassilia
+ASV00636;seqs=89503;samples=1112,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Dysosmobacter
+ASV00642;seqs=88918;samples=1456,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerotignum
+ASV00646;seqs=87531;samples=1535,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00650;seqs=87100;samples=987,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00653;seqs=85596;samples=805,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Ercella
+ASV00655;seqs=85395;samples=2959,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV00656;seqs=85384;samples=1029,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00661;seqs=84758;samples=1368,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV00670;seqs=82800;samples=2328,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Lawsonibacter
+ASV00673;seqs=82746;samples=822,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Enterocloster
+ASV00676;seqs=82561;samples=1555,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00677;seqs=82328;samples=2011,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV00679;seqs=82142;samples=1372,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Blautia
+ASV00683;seqs=81311;samples=403,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerobutyricum
+ASV00693;seqs=79978;samples=1134,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00695;seqs=79736;samples=131,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00699;seqs=79374;samples=1856,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV00701;seqs=79030;samples=2250,Bacteria,Firmicutes,Clostridia,Clostridiales,Eubacteriaceae,Eubacterium
+ASV00704;seqs=78363;samples=743,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Blautia
+ASV00706;seqs=78200;samples=995,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00710;seqs=77921;samples=1050,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Eisenbergiella
+ASV00717;seqs=77073;samples=506,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Muribaculaceae,Paramuribaculum
+ASV00719;seqs=76727;samples=1618,Bacteria,Firmicutes,Negativicutes,Selenomonadales,Selenomonadaceae,Schwartzia
+ASV00723;seqs=76135;samples=1907,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Caproiciproducens
+ASV00732;seqs=74861;samples=844,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetitomaculum
+ASV00741;seqs=73407;samples=996,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Fusicatenibacter
+ASV00744;seqs=72639;samples=709,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00749;seqs=72163;samples=1071,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Ruminococcus2
+ASV00752;seqs=71824;samples=463,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00762;seqs=70577;samples=1470,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Blautia
+ASV00766;seqs=70022;samples=858,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00769;seqs=69740;samples=1989,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Intestinimonas
+ASV00770;seqs=69283;samples=575,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerotruncus
+ASV00787;seqs=67344;samples=1159,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Oscillibacter
+ASV00788;seqs=67085;samples=920,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Mediterraneibacter
+ASV00791;seqs=66543;samples=1357,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00795;seqs=66104;samples=535,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Petroclostridium
+ASV00799;seqs=65273;samples=983,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Mediterraneibacter
+ASV00802;seqs=65156;samples=768,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV00806;seqs=64944;samples=1264,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Enterocloster
+ASV00813;seqs=63382;samples=1926,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV00840;seqs=60573;samples=736,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Dorea
+ASV00845;seqs=59719;samples=1766,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Massiliimalia
+ASV00846;seqs=59682;samples=192,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Muribaculaceae,Paramuribaculum
+ASV00852;seqs=59127;samples=1098,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Butyricicoccus
+ASV00857;seqs=58520;samples=892,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Acutalibacter
+ASV00858;seqs=58102;samples=1499,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Clostridium IV
+ASV00861;seqs=58038;samples=1191,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerotignum
+ASV00867;seqs=57406;samples=886,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV00874;seqs=55977;samples=893,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Clostridium IV
+ASV00880;seqs=55625;samples=1822,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Dorea
+ASV00881;seqs=55615;samples=375,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Oscillibacter
+ASV00882;seqs=55550;samples=684,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Amedibacillus
+ASV00886;seqs=54783;samples=738,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flavonifractor
+ASV00895;seqs=53453;samples=540,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Acutalibacter
+ASV00901;seqs=52801;samples=966,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00904;seqs=52445;samples=1129,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00908;seqs=52040;samples=880,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV00927;seqs=49940;samples=1356,Bacteria,Actinobacteria,Coriobacteriia,Eggerthellales,Eggerthellaceae,Adlercreutzia
+ASV00930;seqs=49772;samples=256,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Muribaculaceae,Muribaculum
+ASV00931;seqs=49678;samples=1030,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00936;seqs=49246;samples=846,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV00937;seqs=49141;samples=1606,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Clostridium IV
+ASV00938;seqs=49136;samples=980,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV00939;seqs=49121;samples=1095,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV00946;seqs=48744;samples=414,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00951;seqs=48467;samples=516,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV00954;seqs=48221;samples=2139,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV00977;seqs=46783;samples=437,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV00981;seqs=46487;samples=583,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Dysosmobacter
+ASV00990;seqs=45383;samples=1183,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Marvinbryantia
+ASV01002;seqs=44202;samples=373,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Monoglobus
+ASV01026;seqs=42854;samples=586,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV01034;seqs=42654;samples=482,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Acutalibacter
+ASV01041;seqs=42423;samples=482,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerobium
+ASV01045;seqs=42275;samples=746,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerotaenia
+ASV01047;seqs=42203;samples=454,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV01057;seqs=41457;samples=817,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV01059;seqs=41395;samples=1004,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Extibacter
+ASV01061;seqs=41250;samples=762,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Dorea
+ASV01065;seqs=41050;samples=653,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Mediterraneibacter
+ASV01070;seqs=40584;samples=354,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV01076;seqs=40112;samples=843,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetitomaculum
+ASV01079;seqs=40012;samples=747,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Coprobacillus
+ASV01081;seqs=39955;samples=646,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV01085;seqs=39699;samples=230,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiales_Incertae Sedis XIII,Bacilliculturomica
+ASV01092;seqs=39228;samples=706,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Clostridium IV
+ASV01100;seqs=38857;samples=679,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Robinsoniella
+ASV01116;seqs=38166;samples=2111,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiales_Incertae Sedis XIII,Ihubacter
+ASV01121;seqs=37599;samples=746,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Longibaculum
+ASV01129;seqs=37333;samples=516,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV01137;seqs=36876;samples=1017,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiales_Incertae Sedis XIII,Bacilliculturomica
+ASV01140;seqs=36714;samples=217,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Bacteroidaceae,Bacteroides
+ASV01143;seqs=36539;samples=442,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV01144;seqs=36488;samples=376,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV01147;seqs=36377;samples=1716,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiales_Incertae Sedis XIII,Aminipila
+ASV01151;seqs=36279;samples=1026,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Stomatobaculum
+ASV01156;seqs=36147;samples=365,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV01165;seqs=35844;samples=1107,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV01166;seqs=35829;samples=801,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV01172;seqs=35551;samples=461,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Mediterraneibacter
+ASV01181;seqs=34851;samples=321,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV01184;seqs=34674;samples=913,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Lawsonibacter
+ASV01194;seqs=34065;samples=587,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Bulleidia
+ASV01199;seqs=33466;samples=158,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV01201;seqs=33399;samples=757,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV01204;seqs=33253;samples=444,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV01212;seqs=32863;samples=1505,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lachnospiracea_incertae_sedis
+ASV01214;seqs=32805;samples=485,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV01226;seqs=32388;samples=635,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Neglecta
+ASV01230;seqs=31692;samples=888,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Butyricicoccus
+ASV01237;seqs=31171;samples=542,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetitomaculum
+ASV01239;seqs=30976;samples=782,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Oscillibacter
+ASV01240;seqs=30826;samples=1076,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Phocea
+ASV01242;seqs=30795;samples=200,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lachnotalea
+ASV01247;seqs=30684;samples=721,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Frisingicoccus
+ASV01261;seqs=29879;samples=629,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Dysosmobacter
+ASV01262;seqs=29868;samples=1126,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Sellimonas
+ASV01277;seqs=29254;samples=1028,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Frisingicoccus
+ASV01285;seqs=29057;samples=389,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Dysosmobacter
+ASV01287;seqs=29026;samples=1049,Bacteria,Firmicutes,Clostridia,Clostridiales,Gracilibacteraceae,Lutispora
+ASV01291;seqs=28959;samples=661,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV01310;seqs=28411;samples=1107,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Marvinbryantia
+ASV01315;seqs=28241;samples=667,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV01316;seqs=28122;samples=515,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV01319;seqs=27963;samples=383,Bacteria,Firmicutes,Negativicutes,Selenomonadales,Selenomonadaceae,Schwartzia
+ASV01321;seqs=27884;samples=1188,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV01331;seqs=27642;samples=1053,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Sporobacter
+ASV01342;seqs=27401;samples=81,Bacteria,Firmicutes,Bacilli,Lactobacillales,Lactobacillaceae,Lactobacillus
+ASV01345;seqs=27226;samples=448,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Oscillibacter
+ASV01349;seqs=26915;samples=474,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV01351;seqs=26756;samples=1055,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Frisingicoccus
+ASV01354;seqs=26731;samples=682,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV01391;seqs=25760;samples=585,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVb
+ASV01401;seqs=25443;samples=928,Bacteria,Actinobacteria,Coriobacteriia,Eggerthellales,Eggerthellaceae,Adlercreutzia
+ASV01413;seqs=25092;samples=297,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV01418;seqs=24880;samples=543,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Coprococcus
+ASV01428;seqs=24527;samples=843,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV01450;seqs=23759;samples=134,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Bacteroidaceae,Bacteroides
+ASV01455;seqs=23539;samples=540,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV01460;seqs=23390;samples=984,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV01461;seqs=23363;samples=1230,Bacteria,Actinobacteria,Coriobacteriia,Coriobacteriales,Coriobacteriaceae,Senegalimassilia
+ASV01463;seqs=23298;samples=382,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV01478;seqs=22893;samples=937,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Longibaculum
+ASV01485;seqs=22737;samples=369,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Butyrivibrio
+ASV01495;seqs=22143;samples=598,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVb
+ASV01503;seqs=21953;samples=1022,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Massiliimalia
+ASV01511;seqs=21712;samples=429,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV01514;seqs=21599;samples=457,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Neglecta
+ASV01519;seqs=21476;samples=571,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Paludicola
+ASV01525;seqs=21424;samples=501,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lachnospiracea_incertae_sedis
+ASV01539;seqs=21104;samples=584,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV01563;seqs=20487;samples=875,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Dysosmobacter
+ASV01576;seqs=20263;samples=508,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV01579;seqs=20178;samples=771,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV01582;seqs=20121;samples=910,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Harryflintia
+ASV01588;seqs=19908;samples=279,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV01600;seqs=19449;samples=723,Bacteria,Firmicutes,Bacilli,Lactobacillales,Lactobacillaceae,Convivina
+ASV01601;seqs=19427;samples=467,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV01604;seqs=19370;samples=376,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV01634;seqs=18485;samples=219,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Mediterraneibacter
+ASV01636;seqs=18460;samples=489,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV01648;seqs=18211;samples=582,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Lawsonibacter
+ASV01651;seqs=18166;samples=747,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Coprococcus
+ASV01653;seqs=18159;samples=478,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Clostridium IV
+ASV01655;seqs=18075;samples=385,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV01661;seqs=18032;samples=1280,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiales_Incertae Sedis XIII,Ihubacter
+ASV01665;seqs=17979;samples=458,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV01669;seqs=17881;samples=409,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Coprococcus
+ASV01680;seqs=17657;samples=490,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV01688;seqs=17518;samples=411,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Dysosmobacter
+ASV01695;seqs=17376;samples=425,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerotignum
+ASV01702;seqs=17219;samples=365,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Fusicatenibacter
+ASV01703;seqs=17216;samples=346,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Coprococcus
+ASV01705;seqs=17187;samples=522,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV01710;seqs=17121;samples=769,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Oscillibacter
+ASV01713;seqs=17082;samples=894,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV01714;seqs=17067;samples=317,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV01717;seqs=17050;samples=169,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Marvinbryantia
+ASV01728;seqs=16831;samples=904,Bacteria,Firmicutes,Clostridia,Clostridiales,Tissierellaceae,Sporanaerobacter
+ASV01741;seqs=16588;samples=547,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Robinsoniella
+ASV01754;seqs=16409;samples=524,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV01755;seqs=16386;samples=726,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerotruncus
+ASV01766;seqs=16228;samples=785,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Agathobacter
+ASV01779;seqs=16014;samples=162,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerobium
+ASV01780;seqs=16011;samples=442,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Phocea
+ASV01781;seqs=15978;samples=156,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV01785;seqs=15935;samples=414,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Mordavella
+ASV01791;seqs=15842;samples=84,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiaceae 1,Clostridium sensu stricto
+ASV01792;seqs=15838;samples=372,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Oscillibacter
+ASV01794;seqs=15800;samples=450,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV01797;seqs=15672;samples=114,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Stomatobaculum
+ASV01800;seqs=15657;samples=247,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV01818;seqs=15452;samples=827,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Enterocloster
+ASV01823;seqs=15360;samples=1149,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiales_Incertae Sedis XIII,Ihubacter
+ASV01845;seqs=14951;samples=114,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lactonifactor
+ASV01847;seqs=14924;samples=219,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV01848;seqs=14903;samples=301,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Phocea
+ASV01861;seqs=14779;samples=151,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerobium
+ASV01863;seqs=14765;samples=1156,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Ercella
+ASV01864;seqs=14754;samples=177,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV01885;seqs=14341;samples=631,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Oscillibacter
+ASV01893;seqs=14165;samples=551,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Sellimonas
+ASV01903;seqs=14041;samples=60,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiaceae 1,Clostridium sensu stricto
+ASV01932;seqs=13518;samples=63,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiaceae 1,Clostridium sensu stricto
+ASV01944;seqs=13393;samples=143,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerobium
+ASV01952;seqs=13263;samples=487,Bacteria,Actinobacteria,Coriobacteriia,Eggerthellales,Eggerthellaceae,Paraeggerthella
+ASV01986;seqs=12842;samples=294,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV01989;seqs=12820;samples=165,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV01990;seqs=12818;samples=59,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lactonifactor
+ASV01995;seqs=12785;samples=529,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV02029;seqs=12494;samples=918,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Coprococcus
+ASV02031;seqs=12447;samples=85,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV02041;seqs=12315;samples=217,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV02049;seqs=12212;samples=558,Bacteria,Actinobacteria,Coriobacteriia,Eggerthellales,Eggerthellaceae,Adlercreutzia
+ASV02050;seqs=12195;samples=546,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Dorea
+ASV02070;seqs=11932;samples=536,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Faecalimonas
+ASV02096;seqs=11662;samples=362,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Petroclostridium
+ASV02101;seqs=11638;samples=542,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Agathobacter
+ASV02119;seqs=11509;samples=170,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV02124;seqs=11465;samples=1220,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV02129;seqs=11412;samples=146,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV02135;seqs=11366;samples=160,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerotignum
+ASV02141;seqs=11292;samples=453,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Phocea
+ASV02154;seqs=11168;samples=148,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV02166;seqs=11065;samples=312,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerotaenia
+ASV02169;seqs=11047;samples=250,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV02174;seqs=11026;samples=388,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV02182;seqs=10943;samples=186,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Bulleidia
+ASV02191;seqs=10867;samples=404,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV02192;seqs=10863;samples=141,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerotignum
+ASV02194;seqs=10849;samples=636,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV02200;seqs=10819;samples=356,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV02207;seqs=10735;samples=318,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Intestinimonas
+ASV02253;seqs=10219;samples=169,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV02262;seqs=10160;samples=298,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV02265;seqs=10141;samples=165,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lachnospiracea_incertae_sedis
+ASV02279;seqs=9999;samples=225,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Frisingicoccus
+ASV02281;seqs=9997;samples=332,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Frisingicoccus
+ASV02290;seqs=9843;samples=418,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Massiliimalia
+ASV02312;seqs=9603;samples=927,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV02314;seqs=9580;samples=247,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV02317;seqs=9519;samples=315,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Frisingicoccus
+ASV02320;seqs=9481;samples=173,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV02348;seqs=9266;samples=452,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Intestinimonas
+ASV02350;seqs=9258;samples=63,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV02365;seqs=9073;samples=180,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Coprococcus
+ASV02380;seqs=8952;samples=297,Bacteria,Actinobacteria,Coriobacteriia,Eggerthellales,Eggerthellaceae,Adlercreutzia
+ASV02403;seqs=8827;samples=170,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lactonifactor
+ASV02406;seqs=8814;samples=408,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV02439;seqs=8556;samples=124,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV02440;seqs=8556;samples=172,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Bariatricus
+ASV02446;seqs=8482;samples=510,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lachnospiracea_incertae_sedis
+ASV02460;seqs=8340;samples=137,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV02471;seqs=8217;samples=194,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV02476;seqs=8162;samples=726,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV02478;seqs=8152;samples=271,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Clostridium IV
+ASV02503;seqs=7945;samples=390,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Oscillibacter
+ASV02526;seqs=7793;samples=285,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Intestinimonas
+ASV02558;seqs=7549;samples=737,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV02562;seqs=7533;samples=296,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Oscillibacter
+ASV02580;seqs=7391;samples=405,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiales_Incertae Sedis XIII,Bacilliculturomica
+ASV02597;seqs=7260;samples=252,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV02627;seqs=7100;samples=63,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV02650;seqs=6975;samples=207,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV02656;seqs=6955;samples=43,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiaceae 1,Clostridium sensu stricto
+ASV02678;seqs=6845;samples=240,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Petroclostridium
+ASV02687;seqs=6820;samples=335,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV02694;seqs=6787;samples=326,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Marvinbryantia
+ASV02701;seqs=6733;samples=198,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV02722;seqs=6547;samples=166,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV02726;seqs=6517;samples=557,Bacteria,Firmicutes,Clostridia,Clostridiales,Gracilibacteraceae,Lutispora
+ASV02771;seqs=6295;samples=294,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Intestinimonas
+ASV02777;seqs=6253;samples=48,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV02779;seqs=6252;samples=185,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV02802;seqs=6132;samples=96,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV02819;seqs=6080;samples=176,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV02832;seqs=6041;samples=213,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Monoglobus
+ASV02888;seqs=5775;samples=90,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Bulleidia
+ASV02958;seqs=5470;samples=104,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV02976;seqs=5382;samples=196,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV02988;seqs=5328;samples=269,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Massiliimalia
+ASV03009;seqs=5231;samples=693,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Coprococcus
+ASV03010;seqs=5228;samples=326,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Pseudoclostridium
+ASV03038;seqs=5146;samples=336,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Coprobacillus
+ASV03064;seqs=5009;samples=185,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Petroclostridium
+ASV03075;seqs=4982;samples=823,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Oscillibacter
+ASV03125;seqs=4795;samples=73,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Oscillibacter
+ASV03138;seqs=4760;samples=89,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV03140;seqs=4758;samples=409,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Clostridium IV
+ASV03158;seqs=4688;samples=279,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Clostridium IV
+ASV03161;seqs=4683;samples=442,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerotignum
+ASV03235;seqs=4430;samples=73,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV03265;seqs=4367;samples=226,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Stomatobaculum
+ASV03300;seqs=4262;samples=196,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Petroclostridium
+ASV03319;seqs=4208;samples=128,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV03347;seqs=4096;samples=99,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Petroclostridium
+ASV03357;seqs=4085;samples=90,Bacteria,Tenericutes,Mollicutes,Entomoplasmatales,Entomoplasmataceae,Entomoplasma
+ASV03380;seqs=4025;samples=117,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Longibaculum
+ASV03424;seqs=3898;samples=238,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiales_Incertae Sedis XIII,Bacilliculturomica
+ASV03454;seqs=3832;samples=172,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV03457;seqs=3823;samples=122,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Paludicola
+ASV03481;seqs=3774;samples=304,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV03484;seqs=3768;samples=646,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV03504;seqs=3718;samples=291,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV03531;seqs=3637;samples=383,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Pseudoflavonifractor
+ASV03532;seqs=3632;samples=65,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerotruncus
+ASV03547;seqs=3600;samples=218,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerotruncus
+ASV03567;seqs=3556;samples=756,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Intestinimonas
+ASV03617;seqs=3452;samples=195,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Blautia
+ASV03631;seqs=3419;samples=398,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV03638;seqs=3404;samples=118,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV03696;seqs=3283;samples=221,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Stomatobaculum
+ASV03725;seqs=3232;samples=184,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Ercella
+ASV03767;seqs=3150;samples=453,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV03769;seqs=3145;samples=273,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Intestinimonas
+ASV03808;seqs=3079;samples=73,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV03810;seqs=3076;samples=69,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV03824;seqs=3051;samples=462,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV03852;seqs=3001;samples=112,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVb
+ASV03921;seqs=2882;samples=231,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Harryflintia
+ASV03937;seqs=2854;samples=90,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV03981;seqs=2773;samples=591,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV04037;seqs=2694;samples=59,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV04047;seqs=2682;samples=96,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lachnotalea
+ASV04173;seqs=2539;samples=119,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Monoglobus
+ASV04178;seqs=2532;samples=48,Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Rikenellaceae,Alistipes
+ASV04179;seqs=2530;samples=312,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV04192;seqs=2512;samples=369,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Stomatobaculum
+ASV04199;seqs=2508;samples=158,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Clostridium IV
+ASV04218;seqs=2485;samples=264,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Frisingicoccus
+ASV04327;seqs=2342;samples=220,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Faecalicatena
+ASV04329;seqs=2339;samples=318,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV04337;seqs=2329;samples=405,Bacteria,Actinobacteria,Coriobacteriia,Eggerthellales,Eggerthellaceae,Adlercreutzia
+ASV04351;seqs=2316;samples=42,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV04412;seqs=2246;samples=845,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Mediterraneibacter
+ASV04417;seqs=2241;samples=37,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV04432;seqs=2224;samples=74,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lactonifactor
+ASV04439;seqs=2215;samples=85,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV04602;seqs=2071;samples=137,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Merdimonas
+ASV04623;seqs=2048;samples=120,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV04641;seqs=2029;samples=53,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Frisingicoccus
+ASV04853;seqs=1826;samples=151,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Dysosmobacter
+ASV04939;seqs=1758;samples=256,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV05002;seqs=1696;samples=31,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV05019;seqs=1681;samples=38,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV05049;seqs=1657;samples=399,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV05218;seqs=1548;samples=108,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV05219;seqs=1548;samples=439,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Mediterraneibacter
+ASV05283;seqs=1502;samples=53,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Ercella
+ASV05331;seqs=1468;samples=192,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerotaenia
+ASV05412;seqs=1420;samples=36,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV05428;seqs=1410;samples=415,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV05659;seqs=1287;samples=110,Bacteria,Tenericutes,Mollicutes,Entomoplasmatales,Entomoplasmataceae,Entomoplasma
+ASV05749;seqs=1240;samples=80,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV05796;seqs=1213;samples=129,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV05881;seqs=1175;samples=44,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV05891;seqs=1169;samples=166,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerotruncus
+ASV05904;seqs=1163;samples=179,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flavonifractor
+ASV05974;seqs=1135;samples=16,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV05990;seqs=1127;samples=75,Bacteria,Actinobacteria,Coriobacteriia,Eggerthellales,Eggerthellaceae,Adlercreutzia
+ASV06234;seqs=1040;samples=203,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV06332;seqs=1005;samples=146,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Dysosmobacter
+ASV06397;seqs=983;samples=27,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV06455;seqs=960;samples=116,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV06467;seqs=954;samples=52,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Sporobacter
+ASV06782;seqs=859;samples=18,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Coprobacillus
+ASV06973;seqs=808;samples=132,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Merdimonas
+ASV06996;seqs=803;samples=16,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV07042;seqs=790;samples=2,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Faecalibaculum
+ASV07142;seqs=767;samples=108,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV07198;seqs=753;samples=106,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Stomatobaculum
+ASV07258;seqs=739;samples=48,Bacteria,Firmicutes,Negativicutes,Selenomonadales,Sporomusaceae,Anaerosinus
+ASV07313;seqs=727;samples=102,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV07335;seqs=722;samples=65,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV07437;seqs=701;samples=155,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Robinsoniella
+ASV07480;seqs=693;samples=22,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV07867;seqs=622;samples=177,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV07916;seqs=615;samples=4,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Turicibacter
+ASV07967;seqs=605;samples=126,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Schaedlerella
+ASV07988;seqs=600;samples=90,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Frisingicoccus
+ASV08040;seqs=592;samples=113,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Paludicola
+ASV08089;seqs=583;samples=85,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV08334;seqs=544;samples=62,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Dorea
+ASV08344;seqs=543;samples=45,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Longibaculum
+ASV08380;seqs=538;samples=37,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV08551;seqs=515;samples=59,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV08582;seqs=511;samples=46,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV08589;seqs=510;samples=23,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Butyricicoccus
+ASV08696;seqs=496;samples=15,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV08723;seqs=492;samples=143,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV08741;seqs=489;samples=14,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV08913;seqs=468;samples=176,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Phocea
+ASV08974;seqs=462;samples=95,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Massiliimalia
+ASV09016;seqs=457;samples=144,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV09017;seqs=457;samples=88,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV09110;seqs=448;samples=113,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Acutalibacter
+ASV09167;seqs=441;samples=65,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Flintibacter
+ASV09186;seqs=438;samples=60,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV09242;seqs=432;samples=126,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Frisingicoccus
+ASV09472;seqs=410;samples=94,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV09508;seqs=406;samples=50,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV09565;seqs=401;samples=5,Eukaryota,Plantae,Liliopsida,Poales,Poaceae,Zea
+ASV09639;seqs=394;samples=114,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV09667;seqs=392;samples=68,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV09813;seqs=380;samples=49,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV09846;seqs=378;samples=16,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Mordavella
+ASV09888;seqs=374;samples=69,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Frisingicoccus
+ASV09937;seqs=370;samples=74,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Paludicola
+ASV10165;seqs=352;samples=102,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV10701;seqs=314;samples=28,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV10807;seqs=306;samples=26,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiales_Incertae Sedis XIII,Aminipila
+ASV10841;seqs=304;samples=54,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Dysosmobacter
+ASV11293;seqs=276;samples=74,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Agathobacter
+ASV11466;seqs=267;samples=72,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV11497;seqs=265;samples=26,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Phocea
+ASV11704;seqs=254;samples=71,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Mediterraneibacter
+ASV11840;seqs=247;samples=90,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Enterocloster
+ASV11900;seqs=244;samples=38,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Intestinimonas
+ASV12045;seqs=238;samples=154,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV12791;seqs=207;samples=34,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Intestinimonas
+ASV12839;seqs=205;samples=19,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Phocea
+ASV12913;seqs=202;samples=55,Bacteria,Actinobacteria,Coriobacteriia,Eggerthellales,Eggerthellaceae,Adlercreutzia
+ASV13059;seqs=197;samples=3,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Lawsonibacter
+ASV13310;seqs=188;samples=66,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV13370;seqs=186;samples=47,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV13993;seqs=167;samples=52,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Eisenbergiella
+ASV14018;seqs=166;samples=10,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV14552;seqs=152;samples=44,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Phocea
+ASV14595;seqs=151;samples=47,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV15031;seqs=141;samples=5,Bacteria,Actinobacteria,Actinobacteria,Micrococcales,Micrococcaceae,Kocuria
+ASV15072;seqs=140;samples=51,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV15073;seqs=140;samples=8,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Anaerobacterium
+ASV15127;seqs=139;samples=45,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Dorea
+ASV15299;seqs=135;samples=56,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerotignum
+ASV15340;seqs=134;samples=37,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV15580;seqs=129;samples=36,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Acutalibacter
+ASV15634;seqs=128;samples=38,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetitomaculum
+ASV15906;seqs=123;samples=60,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Intestinimonas
+ASV15907;seqs=123;samples=9,Bacteria,Proteobacteria,Alphaproteobacteria,Rhizobiales,Brucellaceae,Brucella
+ASV16318;seqs=116;samples=32,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lachnospiracea_incertae_sedis
+ASV16382;seqs=115;samples=11,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV17069;seqs=104;samples=28,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiales_Incertae Sedis XIII,Bacilliculturomica
+ASV17271;seqs=101;samples=37,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Dorea
+ASV17272;seqs=101;samples=43,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Phocea
+ASV17409;seqs=99;samples=8,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Monoglobus
+ASV17557;seqs=97;samples=16,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Mediterraneibacter
+ASV17902;seqs=92;samples=59,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV17985;seqs=91;samples=20,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Tyzzerella
+ASV18068;seqs=90;samples=18,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Phocea
+ASV18610;seqs=84;samples=6,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV19074;seqs=79;samples=27,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Frisingicoccus
+ASV19532;seqs=75;samples=38,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV19533;seqs=75;samples=7,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV19656;seqs=74;samples=13,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV19887;seqs=72;samples=30,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Oscillibacter
+ASV20127;seqs=70;samples=14,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Faecalimonas
+ASV20359;seqs=68;samples=27,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV20576;seqs=66;samples=8,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Coprobacillus
+ASV21528;seqs=59;samples=27,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV21844;seqs=57;samples=26,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Coprococcus
+ASV21999;seqs=56;samples=12,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Dorea
+ASV22593;seqs=52;samples=14,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Dorea
+ASV22594;seqs=52;samples=10,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiales_Incertae Sedis XIII,Bacilliculturomica
+ASV22754;seqs=51;samples=4,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV23295;seqs=48;samples=23,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lactonifactor
+ASV23297;seqs=48;samples=12,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV23880;seqs=45;samples=27,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Paludicola
+ASV24081;seqs=44;samples=17,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Massiliimalia
+ASV24255;seqs=43;samples=12,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV24256;seqs=43;samples=3,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Coprobacillus
+ASV24876;seqs=40;samples=4,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV25314;seqs=38;samples=19,Bacteria,Firmicutes,Clostridia,Clostridiales,Clostridiales_Incertae Sedis XIII,Bacilliculturomica
+ASV25551;seqs=37;samples=18,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Enterocloster
+ASV27057;seqs=31;samples=5,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Clostridium IV
+ASV27313;seqs=30;samples=4,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Murimonas
+ASV28547;seqs=26;samples=11,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV29305;seqs=24;samples=8,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Ercella
+ASV29636;seqs=23;samples=15,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV30077;seqs=22;samples=11,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Extibacter
+ASV30906;seqs=20;samples=11,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV30909;seqs=20;samples=1,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV32408;seqs=17;samples=5,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Harryflintia
+ASV34334;seqs=14;samples=8,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV35044;seqs=13;samples=2,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Bulleidia
+ASV36722;seqs=11;samples=6,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV39944;seqs=8;samples=2,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Schaedlerella
+ASV39946;seqs=8;samples=4,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV41311;seqs=7;samples=1,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Phocea
+ASV41312;seqs=7;samples=1,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Acetatifactor
+ASV41313;seqs=7;samples=1,Bacteria,Actinobacteria,Actinobacteria,Micrococcales,Micrococcaceae,Rothia
+ASV42879;seqs=6;samples=3,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Hungatella
+ASV42882;seqs=6;samples=2,Bacteria,Firmicutes,Negativicutes,Selenomonadales,Selenomonadaceae,Schwartzia
+ASV42883;seqs=6;samples=1,Bacteria,Firmicutes,Clostridia,Clostridiales,Eubacteriaceae,Rhabdanaerobium
+ASV44665;seqs=5;samples=2,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Murimonas
+ASV44666;seqs=5;samples=2,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV44669;seqs=5;samples=1,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Cuneatibacter
+ASV44670;seqs=5;samples=1,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Kineothrix
+ASV46791;seqs=4;samples=4,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV46795;seqs=4;samples=1,Bacteria,Firmicutes,Erysipelotrichia,Erysipelotrichales,Erysipelotrichaceae,Dubosiella
+ASV49264;seqs=3;samples=1,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Agathobacter
+ASV49265;seqs=3;samples=1,Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Sporobacter
+ASV49266;seqs=3;samples=1,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerotignum
+ASV52443;seqs=2;samples=1,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Eisenbergiella
+ASV56845;seqs=1;samples=1,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Anaerosporobacter
+ASV56846;seqs=1;samples=1,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Eisenbergiella
+ASV56847;seqs=1;samples=1,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Clostridium XlVa
+ASV56848;seqs=1;samples=1,Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Lachnospiracea_incertae_sedis
