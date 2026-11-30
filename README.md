@@ -2,6 +2,7 @@
 
 [![Paper](https://img.shields.io/badge/JCI%20Insight-2025-1f6feb)](https://doi.org/10.1172/jci.insight.191090)
 [![DOI](https://img.shields.io/badge/DOI-10.1172%2Fjci.insight.191090-blue)](https://doi.org/10.1172/jci.insight.191090)
+[![Reproduce analysis](https://github.com/DrTBH/serbut-microbiome/actions/workflows/reproduce.yml/badge.svg)](https://github.com/DrTBH/serbut-microbiome/actions/workflows/reproduce.yml)
 
 Code and 16S rRNA sequencing data for the gut microbiome analysis in:
 
@@ -109,6 +110,17 @@ Outputs:
 
 The files in `results/published/` are the outputs from the original analysis (March 2025) for comparison.
 
+### Reproducibility check
+
+Every change to this repository triggers a [GitHub Actions workflow](.github/workflows/reproduce.yml). It installs R and the packages on a fresh machine, reruns the whole analysis from the raw data, and compares the results with `results/published/` using `R/check_against_published.R`. It checks the per-mouse model input, every Seryl and genus coefficient and p-value, and that all figures are produced. The badge at the top shows the latest result, and the full report is on each run's page under [Actions](https://github.com/DrTBH/serbut-microbiome/actions).
+
+To run the same check locally:
+
+```r
+source("R/run_all.R")
+source("R/check_against_published.R")
+```
+
 ## Repository layout
 
 ```
@@ -118,6 +130,7 @@ The files in `results/published/` are the outputs from the original analysis (Ma
 │   ├── 02_regression.R             regression models, significance filter, Rho
 │   ├── 03_plot_rho.R               Supplemental Figure 7A / 8A / 9A plots
 │   ├── run_all.R                   runs 01 -> 03
+│   ├── check_against_published.R   compares a rerun with results/published
 │   └── install_packages.R
 ├── data/
 │   ├── 16S/                        processed 16S data (run MMF.16S.351)
@@ -125,6 +138,7 @@ The files in `results/published/` are the outputs from the original analysis (Ma
 │   └── README.md                   data dictionary
 ├── figures/                        figures as published
 ├── results/published/              original analysis outputs, for comparison
+├── .github/workflows/reproduce.yml automatic rerun and check on GitHub
 ├── CITATION.cff
 └── serbut-microbiome.Rproj
 ```
